@@ -1,0 +1,110 @@
+<!-- AI Labs: "Why AI Labs" section. Paste this whole block where the section should appear.
+     Needs no other files. Fonts: Inter / Inter Tight (falls back to system fonts). -->
+<style>
+/* ===== WHY AI LABS section (self-contained: every rule is scoped to .why) ===== */
+.why{background:#1E2A4F;color:#FAF8F3;padding:clamp(48px,7vw,96px) 0;font-family:Inter,system-ui,sans-serif}
+.why *{box-sizing:border-box;min-width:0}
+.why .w-wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.why .w-kick{font-size:14px;font-weight:600;color:#E8B57A;margin:0 0 10px}
+.why h2{font:600 clamp(28px,3.6vw,42px)/1.08 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;margin:0;color:#FAF8F3;text-wrap:balance;max-width:22ch}
+.why .w-lead{font-size:18px;line-height:1.6;color:#D9D6CF;max-width:62ch;margin:16px 0 0}
+.why .w-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;margin-top:40px}
+.why .w-gap{border-radius:20px;padding:clamp(22px,3vw,32px);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column}
+.why .w-gap h3{font:600 18px/1.3 'Inter Tight',Inter,sans-serif;margin:0;color:#FAF8F3}
+.why .w-gap .w-sub{font-size:14px;color:#A5A8B8;margin:4px 0 0}
+.why .w-row{margin-top:26px}
+.why .w-row .w-lbl{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;color:#D9D6CF}
+.why .w-row .w-lbl b{font:600 22px/1 'Inter Tight',Inter,sans-serif;color:#FAF8F3;white-space:nowrap}
+.why .w-bar{position:relative;height:18px;border-radius:9px;background:rgba(255,255,255,.08);margin-top:10px;overflow:hidden}
+.why .w-bar i{position:absolute;left:0;top:0;bottom:0;width:var(--w);border-radius:9px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.why .w-bar .w-dem{background:linear-gradient(90deg,#C66A2B,#D9A15A)}
+.why .w-bar .w-sup{background:linear-gradient(90deg,#4F6F3A,#A9BC8C)}
+.why .w-bar .w-hole{left:auto;right:0;width:calc(100% - var(--w2));border-radius:0 9px 9px 0;background:repeating-linear-gradient(135deg,rgba(232,181,122,.55) 0 6px,transparent 6px 12px);opacity:0;transition:opacity .6s 1.5s}
+.why .w-callout{margin-top:auto;padding-top:28px;display:flex;align-items:center;gap:18px}
+.why .w-callout b{font:600 clamp(40px,5vw,60px)/1 'Inter Tight',Inter,sans-serif;color:#E8B57A;letter-spacing:-.02em;white-space:nowrap}
+.why .w-callout>span{font-size:16px;line-height:1.4;color:#FAF8F3;max-width:22ch}
+.why .w-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.why .w-tile{border-radius:18px;padding:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);position:relative;overflow:hidden}
+.why .w-tile::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c,#D9A15A)}
+.why .w-tile b{display:block;font:600 clamp(30px,3.4vw,42px)/1 'Inter Tight',Inter,sans-serif;color:#FAF8F3;letter-spacing:-.02em;white-space:nowrap}
+.why .w-tile p{font-size:15px;line-height:1.45;color:#D9D6CF;margin:10px 0 0}
+.why .w-tile small{display:block;font-size:12.5px;color:#A5A8B8;margin-top:8px}
+.why .w-close{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:22px;padding:22px 26px;border-radius:18px;background:#FAF8F3;color:#1E2A4F}
+.why .w-close p{font:600 clamp(18px,2vw,22px)/1.3 'Inter Tight',Inter,sans-serif;margin:0;max-width:48ch}
+.why .w-close a{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:12px;background:#1E2A4F;color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.why .w-close a:focus-visible,.why a:focus-visible{outline:3px solid #D9A15A;outline-offset:3px}
+.why .w-src{font-size:13px;line-height:1.55;color:#A5A8B8;margin:18px 0 0}
+.why .w-src a{color:#D9D6CF}
+/* animation start state (only when JavaScript is running) */
+.why.w-js .w-bar i{width:0}
+.why.w-js.w-on .w-bar .w-dem,.why.w-js.w-on .w-bar .w-sup{width:var(--w)}
+.why.w-js.w-on .w-bar .w-hole{width:calc(100% - var(--w2));opacity:1}
+.why:not(.w-js) .w-bar .w-hole{opacity:1}
+@media(max-width:900px){.why .w-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.why .w-tiles{grid-template-columns:1fr}.why .w-callout{flex-direction:column;align-items:flex-start;gap:8px}}
+@media(prefers-reduced-motion:reduce){.why .w-bar i{transition:none!important}}
+</style>
+<!-- ===== WHY AI LABS section. Numbers live in the data-count attributes; edit them there. ===== -->
+<section id="why" class="why" aria-labelledby="why-h">
+<div class="w-wrap">
+  <p class="w-kick">Why AI Labs</p>
+  <h2 id="why-h">India needs AI talent faster than it can train it.</h2>
+  <p class="w-lead">AI roles are growing faster than the number of people trained to do them, and more of that AI now runs inside machines: cameras, robots and production lines. That work is learned on real hardware, not from slides.</p>
+
+  <div class="w-grid">
+    <div class="w-gap">
+      <h3>AI jobs and trained people in India, 2027</h3>
+      <p class="w-sub">Projected by Bain &amp; Company</p>
+      <div class="w-row">
+        <div class="w-lbl"><span>AI job openings</span><b><span data-count="2.3" data-dec="1">2.3</span> million</b></div>
+        <div class="w-bar"><i class="w-dem" style="--w:100%"></i></div>
+      </div>
+      <div class="w-row">
+        <div class="w-lbl"><span>AI talent available</span><b><span data-count="1.2" data-dec="1">1.2</span> million</b></div>
+        <div class="w-bar" style="--w2:52%"><i class="w-sup" style="--w:52%"></i><i class="w-hole" aria-hidden="true"></i></div>
+      </div>
+      <div class="w-callout"><b><span data-count="10" data-dec="0">10</span> lakh+</b><span>AI roles without trained people to fill them</span></div>
+    </div>
+
+    <div class="w-tiles">
+      <div class="w-tile" style="--c:#C66A2B"><b><span data-count="1.5" data-dec="1">1.5</span>x</b><p>AI job demand compared with the talent available by 2027</p><small>Bain &amp; Company, 2025</small></div>
+      <div class="w-tile" style="--c:#D9A15A"><b><span data-count="53" data-dec="0">53</span>%</b><p>Expected gap between AI talent needed and available in 2026</p><small>TeamLease Digital, FY25-26</small></div>
+      <div class="w-tile" style="--c:#A9BC8C"><b>₹<span data-count="10372" data-dec="0">10,372</span> cr</b><p>IndiaAI Mission, which includes Data and AI Labs in Tier 2 and Tier 3 cities</p><small>Government of India, PIB</small></div>
+      <div class="w-tile" style="--c:#4F6F3A"><b><span data-count="30" data-dec="0">30</span>% a year</b><p>Growth of India's intelligent robotics market, 2025 to 2030</p><small>MarketsandMarkets</small></div>
+    </div>
+  </div>
+
+  <div class="w-close">
+    <p>The gap closes in a lab, not a lecture hall. AI Labs gives students real hardware, real use cases and a certificate that shows what they can build.</p>
+    <a href="#products">See our products</a>
+  </div>
+  <p class="w-src">Sources: <a href="https://theprint.in/economy/2-3-mn-job-openings-by-2027-in-indias-ai-sector-offers-opportunity-to-reskill-over-1-mn-workers-bain-company/2542159" target="_blank" rel="noopener">Bain &amp; Company, March 2025</a> (job openings, talent pool, 1.52x); <a href="https://india.entrepreneur.com/news-and-trends/indias-ai-market-grows-but-talent-gap-expected-to-reach/496465" target="_blank" rel="noopener">TeamLease Digital, Digital Skills and Salary Primer FY25-26</a>; <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2012355" target="_blank" rel="noopener">PIB, Cabinet approves IndiaAI Mission, March 2024</a> (₹10,371.92 crore); <a href="https://www.marketsandmarkets.com/Market-Reports/geography/intelligent-robotics-market/India" target="_blank" rel="noopener">MarketsandMarkets, India Intelligent Robotics Market</a> (30.2% CAGR).</p>
+</div>
+</section>
+<script>
+/* ===== WHY AI LABS: count-up numbers and bar fill when the section scrolls into view ===== */
+(function () {
+  var sec = document.getElementById('why');
+  if (!sec) return;
+  var nums = [].slice.call(sec.querySelectorAll('[data-count]'));
+  var fmt = function (v, d) { return v.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return; // final numbers are already in the HTML
+  sec.classList.add('w-js');
+  nums.forEach(function (el) { el.textContent = fmt(0, +el.dataset.dec || 0); });
+  var run = function () {
+    sec.classList.add('w-on');
+    var t0 = performance.now(), dur = 1800;
+    var step = function (now) {
+      var p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      nums.forEach(function (el) { el.textContent = fmt(+el.dataset.count * e, +el.dataset.dec || 0); });
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  var io = new IntersectionObserver(function (es) {
+    if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); run(); }
+  }, { threshold: 0.25 });
+  io.observe(sec);
+})();
+</script>
