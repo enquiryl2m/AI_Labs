@@ -113,10 +113,16 @@ const agenda: AgendaItem[] = [
 
 const speakers: Speaker[] = [
   {
+    name: "Santhosh Ganapa",
+    role: "Director, L2MRail",
+    bio: "Author of the module \u201cAI for Beginners and Use of AI for Railway Safety\u201d: Foundations of AI.",
+    image: "/assets/img/speakers/santhosh-ganapa.jpeg",
+  },
+  {
     name: "Chandana Narayan",
     role: "YCTO, L2MRail",
     bio: "Author of the module \u201cAI for Beginners and Use of AI for Railway Safety\u201d: Foundations of AI.",
-    image: "/assets/img/user.png",
+    image: "/assets/img/speakers/Chandana.jpeg",
   },
   {
     name: "Yashas H M",
@@ -140,13 +146,13 @@ const speakers: Speaker[] = [
     name: "Nikhil Chunduri",
     role: "Scientist II, L2M Rail",
     bio: "Welcome and introductions, and the live demos on the mobile lab, from capture to the edge device.",
-    image: "/assets/img/user.png",
+    image: "/assets/img/speakers/Nikhil.jpeg",
   },
   {
     name: "Ananya Golla",
     role: "Executive Director, AI-Labs.technology",
     bio: "Moderator for the day.",
-    image: "/assets/img/user.png",
+    image: "/assets/img/speakers/Ananya.png",
   },
 ];
 
